@@ -1,0 +1,2888 @@
+{
+  "flags": [
+    {
+      "MONTH": "2024-01",
+      "TAX_CODE": "PKG",
+      "CATEGORY_NAME": "Packaging Materials",
+      "AMOUNT_INR": 153725.36,
+      "Z_SCORE": -0.15127590688142795,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.05,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-02",
+      "TAX_CODE": "PKG",
+      "CATEGORY_NAME": "Packaging Materials",
+      "AMOUNT_INR": 151814.72,
+      "Z_SCORE": -0.3323572865877081,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.11,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-03",
+      "TAX_CODE": "PKG",
+      "CATEGORY_NAME": "Packaging Materials",
+      "AMOUNT_INR": 160508.84,
+      "Z_SCORE": 0.4916300919514075,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.16,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-04",
+      "TAX_CODE": "PKG",
+      "CATEGORY_NAME": "Packaging Materials",
+      "AMOUNT_INR": 166723.12,
+      "Z_SCORE": 1.0805900196620968,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.36,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-05",
+      "TAX_CODE": "PKG",
+      "CATEGORY_NAME": "Packaging Materials",
+      "AMOUNT_INR": 152577.14,
+      "Z_SCORE": -0.26009874206039496,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.09,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-06",
+      "TAX_CODE": "PKG",
+      "CATEGORY_NAME": "Packaging Materials",
+      "AMOUNT_INR": 146406.19,
+      "Z_SCORE": -0.8449520582782488,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.28,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-07",
+      "TAX_CODE": "PKG",
+      "CATEGORY_NAME": "Packaging Materials",
+      "AMOUNT_INR": 149731.3,
+      "Z_SCORE": -0.5298139336314543,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.18,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-08",
+      "TAX_CODE": "PKG",
+      "CATEGORY_NAME": "Packaging Materials",
+      "AMOUNT_INR": 143936.3,
+      "Z_SCORE": -1.0790364953897666,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.36,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-09",
+      "TAX_CODE": "PKG",
+      "CATEGORY_NAME": "Packaging Materials",
+      "AMOUNT_INR": 167442.99,
+      "Z_SCORE": 1.1488158773899575,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.38,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-10",
+      "TAX_CODE": "PKG",
+      "CATEGORY_NAME": "Packaging Materials",
+      "AMOUNT_INR": 167124.79,
+      "Z_SCORE": 1.1186583934984156,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.37,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-11",
+      "TAX_CODE": "PKG",
+      "CATEGORY_NAME": "Packaging Materials",
+      "AMOUNT_INR": 155932.74,
+      "Z_SCORE": 0.05792907989580515,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.02,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-12",
+      "TAX_CODE": "PKG",
+      "CATEGORY_NAME": "Packaging Materials",
+      "AMOUNT_INR": 142032.72,
+      "Z_SCORE": -1.2594487618456562,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.42,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-01",
+      "TAX_CODE": "PKG",
+      "CATEGORY_NAME": "Packaging Materials",
+      "AMOUNT_INR": 151949.12,
+      "Z_SCORE": -0.31961949326582473,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.11,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-02",
+      "TAX_CODE": "PKG",
+      "CATEGORY_NAME": "Packaging Materials",
+      "AMOUNT_INR": 163993.31,
+      "Z_SCORE": 0.8218716001084372,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.27,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-03",
+      "TAX_CODE": "PKG",
+      "CATEGORY_NAME": "Packaging Materials",
+      "AMOUNT_INR": 162975.55,
+      "Z_SCORE": 0.7254131437745036,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.24,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-04",
+      "TAX_CODE": "PKG",
+      "CATEGORY_NAME": "Packaging Materials",
+      "AMOUNT_INR": 170161.76,
+      "Z_SCORE": 1.4064879782064643,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.47,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-05",
+      "TAX_CODE": "PKG",
+      "CATEGORY_NAME": "Packaging Materials",
+      "AMOUNT_INR": 151605.7,
+      "Z_SCORE": -0.3521672089101786,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.12,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-06",
+      "TAX_CODE": "PKG",
+      "CATEGORY_NAME": "Packaging Materials",
+      "AMOUNT_INR": 139667.48,
+      "Z_SCORE": -1.483614969261226,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.49,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-07",
+      "TAX_CODE": "PKG",
+      "CATEGORY_NAME": "Packaging Materials",
+      "AMOUNT_INR": 144203.81,
+      "Z_SCORE": -1.0536831688158286,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.35,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-08",
+      "TAX_CODE": "PKG",
+      "CATEGORY_NAME": "Packaging Materials",
+      "AMOUNT_INR": 144635.22,
+      "Z_SCORE": -1.012796179106052,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.34,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-09",
+      "TAX_CODE": "PKG",
+      "CATEGORY_NAME": "Packaging Materials",
+      "AMOUNT_INR": 158461.7,
+      "Z_SCORE": 0.29761189090258905,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.1,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-10",
+      "TAX_CODE": "PKG",
+      "CATEGORY_NAME": "Packaging Materials",
+      "AMOUNT_INR": 182507.79,
+      "Z_SCORE": 2.5765860324161234,
+      "ANOMALY_FLAG": true,
+      "SEVERITY_SCORE": 0.86,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-11",
+      "TAX_CODE": "PKG",
+      "CATEGORY_NAME": "Packaging Materials",
+      "AMOUNT_INR": 148105.74,
+      "Z_SCORE": -0.6838767856576564,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.23,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-12",
+      "TAX_CODE": "PKG",
+      "CATEGORY_NAME": "Packaging Materials",
+      "AMOUNT_INR": 151492.95,
+      "Z_SCORE": -0.3628531181143632,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.12,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-01",
+      "TAX_CODE": "CHEM",
+      "CATEGORY_NAME": "Industrial Chemicals",
+      "AMOUNT_INR": 297926.04,
+      "Z_SCORE": 0.21259823179114695,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.07,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-02",
+      "TAX_CODE": "CHEM",
+      "CATEGORY_NAME": "Industrial Chemicals",
+      "AMOUNT_INR": 271300.8,
+      "Z_SCORE": -1.6968038456373802,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.57,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-03",
+      "TAX_CODE": "CHEM",
+      "CATEGORY_NAME": "Industrial Chemicals",
+      "AMOUNT_INR": 301663.84,
+      "Z_SCORE": 0.48065076709270443,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.16,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-04",
+      "TAX_CODE": "CHEM",
+      "CATEGORY_NAME": "Industrial Chemicals",
+      "AMOUNT_INR": 270604.95,
+      "Z_SCORE": -1.7467060225033388,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.58,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-05",
+      "TAX_CODE": "CHEM",
+      "CATEGORY_NAME": "Industrial Chemicals",
+      "AMOUNT_INR": 273554.4,
+      "Z_SCORE": -1.5351892077339098,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.51,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-06",
+      "TAX_CODE": "CHEM",
+      "CATEGORY_NAME": "Industrial Chemicals",
+      "AMOUNT_INR": 297215.12,
+      "Z_SCORE": 0.1616153251624947,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.05,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-07",
+      "TAX_CODE": "CHEM",
+      "CATEGORY_NAME": "Industrial Chemicals",
+      "AMOUNT_INR": 323469.65,
+      "Z_SCORE": 2.0444323109966005,
+      "ANOMALY_FLAG": true,
+      "SEVERITY_SCORE": 0.68,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-08",
+      "TAX_CODE": "CHEM",
+      "CATEGORY_NAME": "Industrial Chemicals",
+      "AMOUNT_INR": 292473.64,
+      "Z_SCORE": -0.17841510318616174,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.06,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-09",
+      "TAX_CODE": "CHEM",
+      "CATEGORY_NAME": "Industrial Chemicals",
+      "AMOUNT_INR": 303915.83,
+      "Z_SCORE": 0.6421499454793876,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.21,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-10",
+      "TAX_CODE": "CHEM",
+      "CATEGORY_NAME": "Industrial Chemicals",
+      "AMOUNT_INR": 298883.31,
+      "Z_SCORE": 0.2812478787674763,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.09,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-11",
+      "TAX_CODE": "CHEM",
+      "CATEGORY_NAME": "Industrial Chemicals",
+      "AMOUNT_INR": 286359.19,
+      "Z_SCORE": -0.6169066823168244,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.21,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-12",
+      "TAX_CODE": "CHEM",
+      "CATEGORY_NAME": "Industrial Chemicals",
+      "AMOUNT_INR": 307103.89,
+      "Z_SCORE": 0.8707784343480998,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.29,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-01",
+      "TAX_CODE": "CHEM",
+      "CATEGORY_NAME": "Industrial Chemicals",
+      "AMOUNT_INR": 311727.34,
+      "Z_SCORE": 1.202344460978731,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.4,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-02",
+      "TAX_CODE": "CHEM",
+      "CATEGORY_NAME": "Industrial Chemicals",
+      "AMOUNT_INR": 307107.49,
+      "Z_SCORE": 0.8710366046961867,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.29,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-03",
+      "TAX_CODE": "CHEM",
+      "CATEGORY_NAME": "Industrial Chemicals",
+      "AMOUNT_INR": 288693.96,
+      "Z_SCORE": -0.44947102020381285,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.15,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-04",
+      "TAX_CODE": "CHEM",
+      "CATEGORY_NAME": "Industrial Chemicals",
+      "AMOUNT_INR": 287142.64,
+      "Z_SCORE": -0.5607223603140404,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.19,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-05",
+      "TAX_CODE": "CHEM",
+      "CATEGORY_NAME": "Industrial Chemicals",
+      "AMOUNT_INR": 281313.92,
+      "Z_SCORE": -0.9787231023448829,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.33,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-06",
+      "TAX_CODE": "CHEM",
+      "CATEGORY_NAME": "Industrial Chemicals",
+      "AMOUNT_INR": 285932.62,
+      "Z_SCORE": -0.6474977171457574,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.22,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-07",
+      "TAX_CODE": "CHEM",
+      "CATEGORY_NAME": "Industrial Chemicals",
+      "AMOUNT_INR": 296447.72,
+      "Z_SCORE": 0.10658201262827163,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.04,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-08",
+      "TAX_CODE": "CHEM",
+      "CATEGORY_NAME": "Industrial Chemicals",
+      "AMOUNT_INR": 310193.97,
+      "Z_SCORE": 1.092380386909664,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.36,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-09",
+      "TAX_CODE": "CHEM",
+      "CATEGORY_NAME": "Industrial Chemicals",
+      "AMOUNT_INR": 298278.95,
+      "Z_SCORE": 0.2379068144422466,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.08,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-10",
+      "TAX_CODE": "CHEM",
+      "CATEGORY_NAME": "Industrial Chemicals",
+      "AMOUNT_INR": 315486.98,
+      "Z_SCORE": 1.4719632297253529,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.49,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-11",
+      "TAX_CODE": "CHEM",
+      "CATEGORY_NAME": "Industrial Chemicals",
+      "AMOUNT_INR": 281283.25,
+      "Z_SCORE": -0.9809225702826255,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.33,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-12",
+      "TAX_CODE": "CHEM",
+      "CATEGORY_NAME": "Industrial Chemicals",
+      "AMOUNT_INR": 290996.75,
+      "Z_SCORE": -0.28432877134965795,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.09,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-01",
+      "TAX_CODE": "LOG",
+      "CATEGORY_NAME": "Logistics & Transportation",
+      "AMOUNT_INR": 103238.44,
+      "Z_SCORE": 1.0384517312863157,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.35,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-02",
+      "TAX_CODE": "LOG",
+      "CATEGORY_NAME": "Logistics & Transportation",
+      "AMOUNT_INR": 91375.41,
+      "Z_SCORE": -1.1318399276017803,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.38,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-03",
+      "TAX_CODE": "LOG",
+      "CATEGORY_NAME": "Logistics & Transportation",
+      "AMOUNT_INR": 94245.03,
+      "Z_SCORE": -0.6068549659032557,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.2,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-04",
+      "TAX_CODE": "LOG",
+      "CATEGORY_NAME": "Logistics & Transportation",
+      "AMOUNT_INR": 93359.07,
+      "Z_SCORE": -0.7689376377087287,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.26,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-05",
+      "TAX_CODE": "LOG",
+      "CATEGORY_NAME": "Logistics & Transportation",
+      "AMOUNT_INR": 101620.42,
+      "Z_SCORE": 0.7424417481779424,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.25,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-06",
+      "TAX_CODE": "LOG",
+      "CATEGORY_NAME": "Logistics & Transportation",
+      "AMOUNT_INR": 94468.33,
+      "Z_SCORE": -0.5660031660317458,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.19,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-07",
+      "TAX_CODE": "LOG",
+      "CATEGORY_NAME": "Logistics & Transportation",
+      "AMOUNT_INR": 86901.27,
+      "Z_SCORE": -1.9503651039435401,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.65,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-08",
+      "TAX_CODE": "LOG",
+      "CATEGORY_NAME": "Logistics & Transportation",
+      "AMOUNT_INR": 104577.01,
+      "Z_SCORE": 1.2833375071663247,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.43,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-09",
+      "TAX_CODE": "LOG",
+      "CATEGORY_NAME": "Logistics & Transportation",
+      "AMOUNT_INR": 100025.57,
+      "Z_SCORE": 0.45067061953899756,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.15,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-10",
+      "TAX_CODE": "LOG",
+      "CATEGORY_NAME": "Logistics & Transportation",
+      "AMOUNT_INR": 90406.14,
+      "Z_SCORE": -1.309163815024342,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.44,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-11",
+      "TAX_CODE": "LOG",
+      "CATEGORY_NAME": "Logistics & Transportation",
+      "AMOUNT_INR": 107013.97,
+      "Z_SCORE": 1.729169133744353,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.58,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-12",
+      "TAX_CODE": "LOG",
+      "CATEGORY_NAME": "Logistics & Transportation",
+      "AMOUNT_INR": 95402.88,
+      "Z_SCORE": -0.39503115720989534,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.13,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-01",
+      "TAX_CODE": "LOG",
+      "CATEGORY_NAME": "Logistics & Transportation",
+      "AMOUNT_INR": 93815.25,
+      "Z_SCORE": -0.6854814170845241,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.23,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-02",
+      "TAX_CODE": "LOG",
+      "CATEGORY_NAME": "Logistics & Transportation",
+      "AMOUNT_INR": 94043.48,
+      "Z_SCORE": -0.6437276943587095,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.21,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-03",
+      "TAX_CODE": "LOG",
+      "CATEGORY_NAME": "Logistics & Transportation",
+      "AMOUNT_INR": 95552.43,
+      "Z_SCORE": -0.36767161099053236,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.12,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-04",
+      "TAX_CODE": "LOG",
+      "CATEGORY_NAME": "Logistics & Transportation",
+      "AMOUNT_INR": 94645.54,
+      "Z_SCORE": -0.5335833386460322,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.18,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-05",
+      "TAX_CODE": "LOG",
+      "CATEGORY_NAME": "Logistics & Transportation",
+      "AMOUNT_INR": 100865.9,
+      "Z_SCORE": 0.6044054739323024,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.2,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-06",
+      "TAX_CODE": "LOG",
+      "CATEGORY_NAME": "Logistics & Transportation",
+      "AMOUNT_INR": 102575.18,
+      "Z_SCORE": 0.9171110918650095,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.31,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-07",
+      "TAX_CODE": "LOG",
+      "CATEGORY_NAME": "Logistics & Transportation",
+      "AMOUNT_INR": 97573.18,
+      "Z_SCORE": 0.002016139078220792,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.0,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-08",
+      "TAX_CODE": "LOG",
+      "CATEGORY_NAME": "Logistics & Transportation",
+      "AMOUNT_INR": 96348.17,
+      "Z_SCORE": -0.2220943103646699,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.07,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-09",
+      "TAX_CODE": "LOG",
+      "CATEGORY_NAME": "Logistics & Transportation",
+      "AMOUNT_INR": 102524.94,
+      "Z_SCORE": 0.9079198942584521,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.3,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-10",
+      "TAX_CODE": "LOG",
+      "CATEGORY_NAME": "Logistics & Transportation",
+      "AMOUNT_INR": 92403.15,
+      "Z_SCORE": -0.9438191985379887,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.31,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-11",
+      "TAX_CODE": "LOG",
+      "CATEGORY_NAME": "Logistics & Transportation",
+      "AMOUNT_INR": 108162.06,
+      "Z_SCORE": 1.939207391310323,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.65,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-12",
+      "TAX_CODE": "LOG",
+      "CATEGORY_NAME": "Logistics & Transportation",
+      "AMOUNT_INR": 100349.01,
+      "Z_SCORE": 0.5098426130474637,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.17,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-01",
+      "TAX_CODE": "MKT",
+      "CATEGORY_NAME": "Marketing Services",
+      "AMOUNT_INR": 129138.18,
+      "Z_SCORE": 0.6563170361951686,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.22,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-02",
+      "TAX_CODE": "MKT",
+      "CATEGORY_NAME": "Marketing Services",
+      "AMOUNT_INR": 116626.27,
+      "Z_SCORE": -0.9258495912430899,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.31,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-03",
+      "TAX_CODE": "MKT",
+      "CATEGORY_NAME": "Marketing Services",
+      "AMOUNT_INR": 134479.61,
+      "Z_SCORE": 1.3317560609961407,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.44,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-04",
+      "TAX_CODE": "MKT",
+      "CATEGORY_NAME": "Marketing Services",
+      "AMOUNT_INR": 133299.28,
+      "Z_SCORE": 1.1824999733672992,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.39,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-05",
+      "TAX_CODE": "MKT",
+      "CATEGORY_NAME": "Marketing Services",
+      "AMOUNT_INR": 117689.51,
+      "Z_SCORE": -0.7913998673434263,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.26,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-06",
+      "TAX_CODE": "MKT",
+      "CATEGORY_NAME": "Marketing Services",
+      "AMOUNT_INR": 112822.76,
+      "Z_SCORE": -1.406814255241449,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.47,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-07",
+      "TAX_CODE": "MKT",
+      "CATEGORY_NAME": "Marketing Services",
+      "AMOUNT_INR": 124931.42,
+      "Z_SCORE": 0.12436026207817398,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.04,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-08",
+      "TAX_CODE": "MKT",
+      "CATEGORY_NAME": "Marketing Services",
+      "AMOUNT_INR": 121972.51,
+      "Z_SCORE": -0.249802328253226,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.08,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-09",
+      "TAX_CODE": "MKT",
+      "CATEGORY_NAME": "Marketing Services",
+      "AMOUNT_INR": 130451.72,
+      "Z_SCORE": 0.8224179074294777,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.27,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-10",
+      "TAX_CODE": "MKT",
+      "CATEGORY_NAME": "Marketing Services",
+      "AMOUNT_INR": 131825.01,
+      "Z_SCORE": 0.9960743362077138,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.33,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-11",
+      "TAX_CODE": "MKT",
+      "CATEGORY_NAME": "Marketing Services",
+      "AMOUNT_INR": 111588.89,
+      "Z_SCORE": -1.562840628241034,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.52,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-12",
+      "TAX_CODE": "MKT",
+      "CATEGORY_NAME": "Marketing Services",
+      "AMOUNT_INR": 129299.61,
+      "Z_SCORE": 0.6767303191125945,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.23,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-01",
+      "TAX_CODE": "MKT",
+      "CATEGORY_NAME": "Marketing Services",
+      "AMOUNT_INR": 112077.26,
+      "Z_SCORE": -1.501084851877392,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.5,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-02",
+      "TAX_CODE": "MKT",
+      "CATEGORY_NAME": "Marketing Services",
+      "AMOUNT_INR": 123939.32,
+      "Z_SCORE": -0.0010936063624944468,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.0,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-03",
+      "TAX_CODE": "MKT",
+      "CATEGORY_NAME": "Marketing Services",
+      "AMOUNT_INR": 126615.65,
+      "Z_SCORE": 0.3373359387678508,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.11,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-04",
+      "TAX_CODE": "MKT",
+      "CATEGORY_NAME": "Marketing Services",
+      "AMOUNT_INR": 135184.32,
+      "Z_SCORE": 1.4208686460468685,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.47,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-05",
+      "TAX_CODE": "MKT",
+      "CATEGORY_NAME": "Marketing Services",
+      "AMOUNT_INR": 122311.9,
+      "Z_SCORE": -0.20688549687526134,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.07,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-06",
+      "TAX_CODE": "MKT",
+      "CATEGORY_NAME": "Marketing Services",
+      "AMOUNT_INR": 123082.72,
+      "Z_SCORE": -0.10941311418053522,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.04,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-07",
+      "TAX_CODE": "MKT",
+      "CATEGORY_NAME": "Marketing Services",
+      "AMOUNT_INR": 120491.24,
+      "Z_SCORE": -0.43711313533427554,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.15,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-08",
+      "TAX_CODE": "MKT",
+      "CATEGORY_NAME": "Marketing Services",
+      "AMOUNT_INR": 121298.75,
+      "Z_SCORE": -0.33500119772261905,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.11,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-09",
+      "TAX_CODE": "MKT",
+      "CATEGORY_NAME": "Marketing Services",
+      "AMOUNT_INR": 137713.98,
+      "Z_SCORE": 1.740751352265621,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.58,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-10",
+      "TAX_CODE": "MKT",
+      "CATEGORY_NAME": "Marketing Services",
+      "AMOUNT_INR": 128804.06,
+      "Z_SCORE": 0.6140666113152211,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.2,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-11",
+      "TAX_CODE": "MKT",
+      "CATEGORY_NAME": "Marketing Services",
+      "AMOUNT_INR": 111419.15,
+      "Z_SCORE": -1.5843047343080836,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.53,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-12",
+      "TAX_CODE": "MKT",
+      "CATEGORY_NAME": "Marketing Services",
+      "AMOUNT_INR": 117688.12,
+      "Z_SCORE": -0.7915756367992598,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.26,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-01",
+      "TAX_CODE": "ITSV",
+      "CATEGORY_NAME": "IT Services",
+      "AMOUNT_INR": 88946.31,
+      "Z_SCORE": -0.17526280150024912,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.06,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-02",
+      "TAX_CODE": "ITSV",
+      "CATEGORY_NAME": "IT Services",
+      "AMOUNT_INR": 85442.26,
+      "Z_SCORE": -1.0775448355359984,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.36,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-03",
+      "TAX_CODE": "ITSV",
+      "CATEGORY_NAME": "IT Services",
+      "AMOUNT_INR": 87297.13,
+      "Z_SCORE": -0.5999215492039262,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.2,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-04",
+      "TAX_CODE": "ITSV",
+      "CATEGORY_NAME": "IT Services",
+      "AMOUNT_INR": 93323.1,
+      "Z_SCORE": 0.9517470824190246,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.32,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-05",
+      "TAX_CODE": "ITSV",
+      "CATEGORY_NAME": "IT Services",
+      "AMOUNT_INR": 86953.85,
+      "Z_SCORE": -0.6883150871510989,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.23,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-06",
+      "TAX_CODE": "ITSV",
+      "CATEGORY_NAME": "IT Services",
+      "AMOUNT_INR": 93656.37,
+      "Z_SCORE": 1.0375630763355168,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.35,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-07",
+      "TAX_CODE": "ITSV",
+      "CATEGORY_NAME": "IT Services",
+      "AMOUNT_INR": 90391.71,
+      "Z_SCORE": 0.1969232266658098,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.07,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-08",
+      "TAX_CODE": "ITSV",
+      "CATEGORY_NAME": "IT Services",
+      "AMOUNT_INR": 87616.08,
+      "Z_SCORE": -0.5177929109836669,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.17,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-09",
+      "TAX_CODE": "ITSV",
+      "CATEGORY_NAME": "IT Services",
+      "AMOUNT_INR": 83630.83,
+      "Z_SCORE": -1.543982456264404,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.51,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-10",
+      "TAX_CODE": "ITSV",
+      "CATEGORY_NAME": "IT Services",
+      "AMOUNT_INR": 90271.04,
+      "Z_SCORE": 0.16585107499927954,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.06,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-11",
+      "TAX_CODE": "ITSV",
+      "CATEGORY_NAME": "IT Services",
+      "AMOUNT_INR": 92640.86,
+      "Z_SCORE": 0.7760723931592954,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.26,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-12",
+      "TAX_CODE": "ITSV",
+      "CATEGORY_NAME": "IT Services",
+      "AMOUNT_INR": 86475.36,
+      "Z_SCORE": -0.8115247817803907,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.27,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-01",
+      "TAX_CODE": "ITSV",
+      "CATEGORY_NAME": "IT Services",
+      "AMOUNT_INR": 92348.74,
+      "Z_SCORE": 0.7008523969313539,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.23,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-02",
+      "TAX_CODE": "ITSV",
+      "CATEGORY_NAME": "IT Services",
+      "AMOUNT_INR": 85613.93,
+      "Z_SCORE": -1.0333403416552274,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.34,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-03",
+      "TAX_CODE": "ITSV",
+      "CATEGORY_NAME": "IT Services",
+      "AMOUNT_INR": 89653.04,
+      "Z_SCORE": 0.006717986991376524,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.0,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-04",
+      "TAX_CODE": "ITSV",
+      "CATEGORY_NAME": "IT Services",
+      "AMOUNT_INR": 88994.42,
+      "Z_SCORE": -0.16287462534481173,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.05,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-05",
+      "TAX_CODE": "ITSV",
+      "CATEGORY_NAME": "IT Services",
+      "AMOUNT_INR": 86022.64,
+      "Z_SCORE": -0.9280987811378956,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.31,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-06",
+      "TAX_CODE": "ITSV",
+      "CATEGORY_NAME": "IT Services",
+      "AMOUNT_INR": 92317.71,
+      "Z_SCORE": 0.6928622679331581,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.23,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-07",
+      "TAX_CODE": "ITSV",
+      "CATEGORY_NAME": "IT Services",
+      "AMOUNT_INR": 100415.96,
+      "Z_SCORE": 2.7781365882567837,
+      "ANOMALY_FLAG": true,
+      "SEVERITY_SCORE": 0.93,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-08",
+      "TAX_CODE": "ITSV",
+      "CATEGORY_NAME": "IT Services",
+      "AMOUNT_INR": 90205.07,
+      "Z_SCORE": 0.14886400409979858,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.05,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-09",
+      "TAX_CODE": "ITSV",
+      "CATEGORY_NAME": "IT Services",
+      "AMOUNT_INR": 84598.67,
+      "Z_SCORE": -1.2947666506049083,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.43,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-10",
+      "TAX_CODE": "ITSV",
+      "CATEGORY_NAME": "IT Services",
+      "AMOUNT_INR": 95701.1,
+      "Z_SCORE": 1.564074725271441,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.52,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-11",
+      "TAX_CODE": "ITSV",
+      "CATEGORY_NAME": "IT Services",
+      "AMOUNT_INR": 88019.8,
+      "Z_SCORE": -0.4138362600280831,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.14,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-12",
+      "TAX_CODE": "ITSV",
+      "CATEGORY_NAME": "IT Services",
+      "AMOUNT_INR": 90510.83,
+      "Z_SCORE": 0.22759625812778497,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.08,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-01",
+      "TAX_CODE": "FAC",
+      "CATEGORY_NAME": "Facility Management",
+      "AMOUNT_INR": 79063.45,
+      "Z_SCORE": -0.5362075500763565,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.18,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-02",
+      "TAX_CODE": "FAC",
+      "CATEGORY_NAME": "Facility Management",
+      "AMOUNT_INR": 81256.99,
+      "Z_SCORE": -0.06728626897570396,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.02,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-03",
+      "TAX_CODE": "FAC",
+      "CATEGORY_NAME": "Facility Management",
+      "AMOUNT_INR": 78833.23,
+      "Z_SCORE": -0.5854225438011084,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.2,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-04",
+      "TAX_CODE": "FAC",
+      "CATEGORY_NAME": "Facility Management",
+      "AMOUNT_INR": 80685.47,
+      "Z_SCORE": -0.18946224505758338,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.06,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-05",
+      "TAX_CODE": "FAC",
+      "CATEGORY_NAME": "Facility Management",
+      "AMOUNT_INR": 82446.71,
+      "Z_SCORE": 0.18704464204076565,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.06,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-06",
+      "TAX_CODE": "FAC",
+      "CATEGORY_NAME": "Facility Management",
+      "AMOUNT_INR": 85424.96,
+      "Z_SCORE": 0.8237163259115923,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.27,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-07",
+      "TAX_CODE": "FAC",
+      "CATEGORY_NAME": "Facility Management",
+      "AMOUNT_INR": 78803.97,
+      "Z_SCORE": -0.5916775638531715,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.2,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-08",
+      "TAX_CODE": "FAC",
+      "CATEGORY_NAME": "Facility Management",
+      "AMOUNT_INR": 82053.07,
+      "Z_SCORE": 0.10289474138134759,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.03,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-09",
+      "TAX_CODE": "FAC",
+      "CATEGORY_NAME": "Facility Management",
+      "AMOUNT_INR": 78317.42,
+      "Z_SCORE": -0.6956891840285606,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.23,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-10",
+      "TAX_CODE": "FAC",
+      "CATEGORY_NAME": "Facility Management",
+      "AMOUNT_INR": 89852.97,
+      "Z_SCORE": 1.770308647878135,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.59,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-11",
+      "TAX_CODE": "FAC",
+      "CATEGORY_NAME": "Facility Management",
+      "AMOUNT_INR": 88761.82,
+      "Z_SCORE": 1.537049415827216,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.51,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-12",
+      "TAX_CODE": "FAC",
+      "CATEGORY_NAME": "Facility Management",
+      "AMOUNT_INR": 78711.75,
+      "Z_SCORE": -0.6113917794786456,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.2,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-01",
+      "TAX_CODE": "FAC",
+      "CATEGORY_NAME": "Facility Management",
+      "AMOUNT_INR": 81187.94,
+      "Z_SCORE": -0.0820473467130606,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.03,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-02",
+      "TAX_CODE": "FAC",
+      "CATEGORY_NAME": "Facility Management",
+      "AMOUNT_INR": 83148.34,
+      "Z_SCORE": 0.3370347213001568,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.11,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-03",
+      "TAX_CODE": "FAC",
+      "CATEGORY_NAME": "Facility Management",
+      "AMOUNT_INR": 81364.61,
+      "Z_SCORE": -0.04427993753335512,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.01,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-04",
+      "TAX_CODE": "FAC",
+      "CATEGORY_NAME": "Facility Management",
+      "AMOUNT_INR": 82856.0,
+      "Z_SCORE": 0.27454010195564404,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.09,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-05",
+      "TAX_CODE": "FAC",
+      "CATEGORY_NAME": "Facility Management",
+      "AMOUNT_INR": 80614.9,
+      "Z_SCORE": -0.20454825890154166,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.07,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-06",
+      "TAX_CODE": "FAC",
+      "CATEGORY_NAME": "Facility Management",
+      "AMOUNT_INR": 95410.93,
+      "Z_SCORE": 2.9584546235640894,
+      "ANOMALY_FLAG": true,
+      "SEVERITY_SCORE": 0.99,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-07",
+      "TAX_CODE": "FAC",
+      "CATEGORY_NAME": "Facility Management",
+      "AMOUNT_INR": 72530.94,
+      "Z_SCORE": -1.9326867380568853,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.64,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-08",
+      "TAX_CODE": "FAC",
+      "CATEGORY_NAME": "Facility Management",
+      "AMOUNT_INR": 77393.6,
+      "Z_SCORE": -0.893177653765333,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.3,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-09",
+      "TAX_CODE": "FAC",
+      "CATEGORY_NAME": "Facility Management",
+      "AMOUNT_INR": 78662.0,
+      "Z_SCORE": -0.6220270237571897,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.21,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-10",
+      "TAX_CODE": "FAC",
+      "CATEGORY_NAME": "Facility Management",
+      "AMOUNT_INR": 77169.32,
+      "Z_SCORE": -0.9411228313892894,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.31,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-11",
+      "TAX_CODE": "FAC",
+      "CATEGORY_NAME": "Facility Management",
+      "AMOUNT_INR": 80522.96,
+      "Z_SCORE": -0.224202617875797,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.07,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-12",
+      "TAX_CODE": "FAC",
+      "CATEGORY_NAME": "Facility Management",
+      "AMOUNT_INR": 82648.52,
+      "Z_SCORE": 0.2301863234046438,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.08,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-01",
+      "TAX_CODE": "MRO",
+      "CATEGORY_NAME": "MRO & Parts",
+      "AMOUNT_INR": 75527.24,
+      "Z_SCORE": 1.4754389000048749,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.49,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-02",
+      "TAX_CODE": "MRO",
+      "CATEGORY_NAME": "MRO & Parts",
+      "AMOUNT_INR": 66821.92,
+      "Z_SCORE": -1.5724281751906026,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.52,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-03",
+      "TAX_CODE": "MRO",
+      "CATEGORY_NAME": "MRO & Parts",
+      "AMOUNT_INR": 67894.03,
+      "Z_SCORE": -1.1970658944257575,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.4,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-04",
+      "TAX_CODE": "MRO",
+      "CATEGORY_NAME": "MRO & Parts",
+      "AMOUNT_INR": 69595.23,
+      "Z_SCORE": -0.6014494818961166,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.2,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-05",
+      "TAX_CODE": "MRO",
+      "CATEGORY_NAME": "MRO & Parts",
+      "AMOUNT_INR": 73608.5,
+      "Z_SCORE": 0.8036583713326856,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.27,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-06",
+      "TAX_CODE": "MRO",
+      "CATEGORY_NAME": "MRO & Parts",
+      "AMOUNT_INR": 69747.96,
+      "Z_SCORE": -0.5479763484105427,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.18,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-07",
+      "TAX_CODE": "MRO",
+      "CATEGORY_NAME": "MRO & Parts",
+      "AMOUNT_INR": 70321.16,
+      "Z_SCORE": -0.34729016944158597,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.12,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-08",
+      "TAX_CODE": "MRO",
+      "CATEGORY_NAME": "MRO & Parts",
+      "AMOUNT_INR": 70339.77,
+      "Z_SCORE": -0.34077452081874504,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.11,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-09",
+      "TAX_CODE": "MRO",
+      "CATEGORY_NAME": "MRO & Parts",
+      "AMOUNT_INR": 68800.5,
+      "Z_SCORE": -0.8796967376742025,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.29,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-10",
+      "TAX_CODE": "MRO",
+      "CATEGORY_NAME": "MRO & Parts",
+      "AMOUNT_INR": 69326.74,
+      "Z_SCORE": -0.6954519804853936,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.23,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-11",
+      "TAX_CODE": "MRO",
+      "CATEGORY_NAME": "MRO & Parts",
+      "AMOUNT_INR": 66533.12,
+      "Z_SCORE": -1.673541518676708,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.56,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-12",
+      "TAX_CODE": "MRO",
+      "CATEGORY_NAME": "MRO & Parts",
+      "AMOUNT_INR": 72847.31,
+      "Z_SCORE": 0.5371539879248326,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.18,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-01",
+      "TAX_CODE": "MRO",
+      "CATEGORY_NAME": "MRO & Parts",
+      "AMOUNT_INR": 70876.72,
+      "Z_SCORE": -0.1527800271038441,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.05,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-02",
+      "TAX_CODE": "MRO",
+      "CATEGORY_NAME": "MRO & Parts",
+      "AMOUNT_INR": 74055.08,
+      "Z_SCORE": 0.9600129313535465,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.32,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-03",
+      "TAX_CODE": "MRO",
+      "CATEGORY_NAME": "MRO & Parts",
+      "AMOUNT_INR": 70968.42,
+      "Z_SCORE": -0.12067443985427533,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.04,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-04",
+      "TAX_CODE": "MRO",
+      "CATEGORY_NAME": "MRO & Parts",
+      "AMOUNT_INR": 71656.33,
+      "Z_SCORE": 0.12017348299034496,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.04,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-05",
+      "TAX_CODE": "MRO",
+      "CATEGORY_NAME": "MRO & Parts",
+      "AMOUNT_INR": 70203.73,
+      "Z_SCORE": -0.38840422735562335,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.13,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-06",
+      "TAX_CODE": "MRO",
+      "CATEGORY_NAME": "MRO & Parts",
+      "AMOUNT_INR": 71998.12,
+      "Z_SCORE": 0.23983944445196176,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.08,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-07",
+      "TAX_CODE": "MRO",
+      "CATEGORY_NAME": "MRO & Parts",
+      "AMOUNT_INR": 72401.91,
+      "Z_SCORE": 0.3812125641412099,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.13,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-08",
+      "TAX_CODE": "MRO",
+      "CATEGORY_NAME": "MRO & Parts",
+      "AMOUNT_INR": 77503.8,
+      "Z_SCORE": 2.167463104301599,
+      "ANOMALY_FLAG": true,
+      "SEVERITY_SCORE": 0.72,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-09",
+      "TAX_CODE": "MRO",
+      "CATEGORY_NAME": "MRO & Parts",
+      "AMOUNT_INR": 68337.69,
+      "Z_SCORE": -1.0417336715343262,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.35,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-10",
+      "TAX_CODE": "MRO",
+      "CATEGORY_NAME": "MRO & Parts",
+      "AMOUNT_INR": 71553.37,
+      "Z_SCORE": 0.08412559571427175,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.03,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-11",
+      "TAX_CODE": "MRO",
+      "CATEGORY_NAME": "MRO & Parts",
+      "AMOUNT_INR": 75044.46,
+      "Z_SCORE": 1.3064101605027234,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.44,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-12",
+      "TAX_CODE": "MRO",
+      "CATEGORY_NAME": "MRO & Parts",
+      "AMOUNT_INR": 75551.06,
+      "Z_SCORE": 1.483778650149744,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.49,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-01",
+      "TAX_CODE": "OFF",
+      "CATEGORY_NAME": "Office Supplies",
+      "AMOUNT_INR": 20767.43,
+      "Z_SCORE": 0.8589368050780296,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.29,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-02",
+      "TAX_CODE": "OFF",
+      "CATEGORY_NAME": "Office Supplies",
+      "AMOUNT_INR": 18587.7,
+      "Z_SCORE": -1.1694594616688798,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.39,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-03",
+      "TAX_CODE": "OFF",
+      "CATEGORY_NAME": "Office Supplies",
+      "AMOUNT_INR": 21852.28,
+      "Z_SCORE": 1.868468118580336,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.62,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-04",
+      "TAX_CODE": "OFF",
+      "CATEGORY_NAME": "Office Supplies",
+      "AMOUNT_INR": 19698.9,
+      "Z_SCORE": -0.1354075691825775,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.05,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-05",
+      "TAX_CODE": "OFF",
+      "CATEGORY_NAME": "Office Supplies",
+      "AMOUNT_INR": 20931.28,
+      "Z_SCORE": 1.01141106946237,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.34,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-06",
+      "TAX_CODE": "OFF",
+      "CATEGORY_NAME": "Office Supplies",
+      "AMOUNT_INR": 21003.53,
+      "Z_SCORE": 1.0786449150636437,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.36,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-07",
+      "TAX_CODE": "OFF",
+      "CATEGORY_NAME": "Office Supplies",
+      "AMOUNT_INR": 18012.43,
+      "Z_SCORE": -1.7047897642162115,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.57,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-08",
+      "TAX_CODE": "OFF",
+      "CATEGORY_NAME": "Office Supplies",
+      "AMOUNT_INR": 20968.64,
+      "Z_SCORE": 1.0461772490009669,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.35,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-09",
+      "TAX_CODE": "OFF",
+      "CATEGORY_NAME": "Office Supplies",
+      "AMOUNT_INR": 19197.72,
+      "Z_SCORE": -0.6017917731749145,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.2,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-10",
+      "TAX_CODE": "OFF",
+      "CATEGORY_NAME": "Office Supplies",
+      "AMOUNT_INR": 20301.55,
+      "Z_SCORE": 0.42540180177392667,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.14,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-11",
+      "TAX_CODE": "OFF",
+      "CATEGORY_NAME": "Office Supplies",
+      "AMOUNT_INR": 19433.7,
+      "Z_SCORE": -0.3821953318601944,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.13,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-12",
+      "TAX_CODE": "OFF",
+      "CATEGORY_NAME": "Office Supplies",
+      "AMOUNT_INR": 18769.14,
+      "Z_SCORE": -1.0006164312758692,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.33,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-01",
+      "TAX_CODE": "OFF",
+      "CATEGORY_NAME": "Office Supplies",
+      "AMOUNT_INR": 20346.45,
+      "Z_SCORE": 0.4671844961337507,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.16,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-02",
+      "TAX_CODE": "OFF",
+      "CATEGORY_NAME": "Office Supplies",
+      "AMOUNT_INR": 19179.32,
+      "Z_SCORE": -0.6189143027121261,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.21,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-03",
+      "TAX_CODE": "OFF",
+      "CATEGORY_NAME": "Office Supplies",
+      "AMOUNT_INR": 20827.18,
+      "Z_SCORE": 0.9145384974610898,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.3,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-04",
+      "TAX_CODE": "OFF",
+      "CATEGORY_NAME": "Office Supplies",
+      "AMOUNT_INR": 19927.17,
+      "Z_SCORE": 0.07701416002714602,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.03,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-05",
+      "TAX_CODE": "OFF",
+      "CATEGORY_NAME": "Office Supplies",
+      "AMOUNT_INR": 18857.03,
+      "Z_SCORE": -0.9188284355679676,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.31,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-06",
+      "TAX_CODE": "OFF",
+      "CATEGORY_NAME": "Office Supplies",
+      "AMOUNT_INR": 21135.57,
+      "Z_SCORE": 1.2015176759382766,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.4,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-07",
+      "TAX_CODE": "OFF",
+      "CATEGORY_NAME": "Office Supplies",
+      "AMOUNT_INR": 18387.28,
+      "Z_SCORE": -1.3559647535084285,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.45,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-08",
+      "TAX_CODE": "OFF",
+      "CATEGORY_NAME": "Office Supplies",
+      "AMOUNT_INR": 20633.92,
+      "Z_SCORE": 0.7346961029849337,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.24,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-09",
+      "TAX_CODE": "OFF",
+      "CATEGORY_NAME": "Office Supplies",
+      "AMOUNT_INR": 19346.67,
+      "Z_SCORE": -0.46318303542668593,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.15,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-10",
+      "TAX_CODE": "OFF",
+      "CATEGORY_NAME": "Office Supplies",
+      "AMOUNT_INR": 20774.63,
+      "Z_SCORE": 0.8656369253317213,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.29,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-11",
+      "TAX_CODE": "OFF",
+      "CATEGORY_NAME": "Office Supplies",
+      "AMOUNT_INR": 18564.14,
+      "Z_SCORE": -1.1913837440545696,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.4,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-12",
+      "TAX_CODE": "OFF",
+      "CATEGORY_NAME": "Office Supplies",
+      "AMOUNT_INR": 18762.18,
+      "Z_SCORE": -1.0070932141877698,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.34,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-01",
+      "TAX_CODE": "PROF",
+      "CATEGORY_NAME": "Professional Services",
+      "AMOUNT_INR": 58591.58,
+      "Z_SCORE": -0.49218154767580746,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.16,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-02",
+      "TAX_CODE": "PROF",
+      "CATEGORY_NAME": "Professional Services",
+      "AMOUNT_INR": 64396.95,
+      "Z_SCORE": 1.428315828726729,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.48,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-03",
+      "TAX_CODE": "PROF",
+      "CATEGORY_NAME": "Professional Services",
+      "AMOUNT_INR": 59959.51,
+      "Z_SCORE": -0.039651222114762324,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.01,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-04",
+      "TAX_CODE": "PROF",
+      "CATEGORY_NAME": "Professional Services",
+      "AMOUNT_INR": 55564.43,
+      "Z_SCORE": -1.4936049940671565,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.5,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-05",
+      "TAX_CODE": "PROF",
+      "CATEGORY_NAME": "Professional Services",
+      "AMOUNT_INR": 57482.35,
+      "Z_SCORE": -0.8591303045727827,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.29,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-06",
+      "TAX_CODE": "PROF",
+      "CATEGORY_NAME": "Professional Services",
+      "AMOUNT_INR": 61084.91,
+      "Z_SCORE": 0.33264679634115335,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.11,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-07",
+      "TAX_CODE": "PROF",
+      "CATEGORY_NAME": "Professional Services",
+      "AMOUNT_INR": 59340.98,
+      "Z_SCORE": -0.24426957412785702,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.08,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-08",
+      "TAX_CODE": "PROF",
+      "CATEGORY_NAME": "Professional Services",
+      "AMOUNT_INR": 57893.84,
+      "Z_SCORE": -0.7230036726068828,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.24,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-09",
+      "TAX_CODE": "PROF",
+      "CATEGORY_NAME": "Professional Services",
+      "AMOUNT_INR": 59516.14,
+      "Z_SCORE": -0.18632420278190298,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.06,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-10",
+      "TAX_CODE": "PROF",
+      "CATEGORY_NAME": "Professional Services",
+      "AMOUNT_INR": 59895.86,
+      "Z_SCORE": -0.0607075299828266,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.02,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-11",
+      "TAX_CODE": "PROF",
+      "CATEGORY_NAME": "Professional Services",
+      "AMOUNT_INR": 60298.95,
+      "Z_SCORE": 0.07264026480959702,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.02,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-12",
+      "TAX_CODE": "PROF",
+      "CATEGORY_NAME": "Professional Services",
+      "AMOUNT_INR": 60682.38,
+      "Z_SCORE": 0.1994842573602916,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.07,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-01",
+      "TAX_CODE": "PROF",
+      "CATEGORY_NAME": "Professional Services",
+      "AMOUNT_INR": 57959.93,
+      "Z_SCORE": -0.7011401787027128,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.23,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-02",
+      "TAX_CODE": "PROF",
+      "CATEGORY_NAME": "Professional Services",
+      "AMOUNT_INR": 62890.13,
+      "Z_SCORE": 0.9298387537580584,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.31,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-03",
+      "TAX_CODE": "PROF",
+      "CATEGORY_NAME": "Professional Services",
+      "AMOUNT_INR": 60039.01,
+      "Z_SCORE": -0.013351513151509026,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.0,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-04",
+      "TAX_CODE": "PROF",
+      "CATEGORY_NAME": "Professional Services",
+      "AMOUNT_INR": 57459.62,
+      "Z_SCORE": -0.8666497056386273,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.29,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-05",
+      "TAX_CODE": "PROF",
+      "CATEGORY_NAME": "Professional Services",
+      "AMOUNT_INR": 61073.36,
+      "Z_SCORE": 0.3288258952276231,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.11,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-06",
+      "TAX_CODE": "PROF",
+      "CATEGORY_NAME": "Professional Services",
+      "AMOUNT_INR": 62862.01,
+      "Z_SCORE": 0.9205362655059004,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.31,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-07",
+      "TAX_CODE": "PROF",
+      "CATEGORY_NAME": "Professional Services",
+      "AMOUNT_INR": 58584.2,
+      "Z_SCORE": -0.494622954621077,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.16,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-08",
+      "TAX_CODE": "PROF",
+      "CATEGORY_NAME": "Professional Services",
+      "AMOUNT_INR": 53924.57,
+      "Z_SCORE": -2.036093556840497,
+      "ANOMALY_FLAG": true,
+      "SEVERITY_SCORE": 0.68,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-09",
+      "TAX_CODE": "PROF",
+      "CATEGORY_NAME": "Professional Services",
+      "AMOUNT_INR": 65296.36,
+      "Z_SCORE": 1.7258532027976692,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.58,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-10",
+      "TAX_CODE": "PROF",
+      "CATEGORY_NAME": "Professional Services",
+      "AMOUNT_INR": 57219.21,
+      "Z_SCORE": -0.9461806871714048,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.32,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-11",
+      "TAX_CODE": "PROF",
+      "CATEGORY_NAME": "Professional Services",
+      "AMOUNT_INR": 63489.49,
+      "Z_SCORE": 1.1281154023645428,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.38,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-12",
+      "TAX_CODE": "PROF",
+      "CATEGORY_NAME": "Professional Services",
+      "AMOUNT_INR": 66399.1,
+      "Z_SCORE": 2.090654977164186,
+      "ANOMALY_FLAG": true,
+      "SEVERITY_SCORE": 0.7,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-01",
+      "TAX_CODE": "TRVL",
+      "CATEGORY_NAME": "Travel Services",
+      "AMOUNT_INR": 51356.4,
+      "Z_SCORE": 0.6781755258484028,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.23,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-02",
+      "TAX_CODE": "TRVL",
+      "CATEGORY_NAME": "Travel Services",
+      "AMOUNT_INR": 49435.56,
+      "Z_SCORE": -0.22195139278592213,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.07,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-03",
+      "TAX_CODE": "TRVL",
+      "CATEGORY_NAME": "Travel Services",
+      "AMOUNT_INR": 47355.72,
+      "Z_SCORE": -1.1965874741109714,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.4,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-04",
+      "TAX_CODE": "TRVL",
+      "CATEGORY_NAME": "Travel Services",
+      "AMOUNT_INR": 48200.39,
+      "Z_SCORE": -0.8007657480104882,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.27,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-05",
+      "TAX_CODE": "TRVL",
+      "CATEGORY_NAME": "Travel Services",
+      "AMOUNT_INR": 49226.97,
+      "Z_SCORE": -0.31969897923660534,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.11,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-06",
+      "TAX_CODE": "TRVL",
+      "CATEGORY_NAME": "Travel Services",
+      "AMOUNT_INR": 48387.2,
+      "Z_SCORE": -0.7132245110151758,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.24,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-07",
+      "TAX_CODE": "TRVL",
+      "CATEGORY_NAME": "Travel Services",
+      "AMOUNT_INR": 50892.78,
+      "Z_SCORE": 0.46091805410830616,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.15,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-08",
+      "TAX_CODE": "TRVL",
+      "CATEGORY_NAME": "Travel Services",
+      "AMOUNT_INR": 49180.84,
+      "Z_SCORE": -0.34131600863864064,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.11,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-09",
+      "TAX_CODE": "TRVL",
+      "CATEGORY_NAME": "Travel Services",
+      "AMOUNT_INR": 51010.13,
+      "Z_SCORE": 0.5159095650627513,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.17,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-10",
+      "TAX_CODE": "TRVL",
+      "CATEGORY_NAME": "Travel Services",
+      "AMOUNT_INR": 47078.3,
+      "Z_SCORE": -1.3265895616182768,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.44,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-11",
+      "TAX_CODE": "TRVL",
+      "CATEGORY_NAME": "Travel Services",
+      "AMOUNT_INR": 48741.31,
+      "Z_SCORE": -0.5472846393144611,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.18,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-12",
+      "TAX_CODE": "TRVL",
+      "CATEGORY_NAME": "Travel Services",
+      "AMOUNT_INR": 53267.86,
+      "Z_SCORE": 1.5739068724950587,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.52,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-01",
+      "TAX_CODE": "TRVL",
+      "CATEGORY_NAME": "Travel Services",
+      "AMOUNT_INR": 50580.63,
+      "Z_SCORE": 0.3146411035805655,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.1,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-02",
+      "TAX_CODE": "TRVL",
+      "CATEGORY_NAME": "Travel Services",
+      "AMOUNT_INR": 51031.95,
+      "Z_SCORE": 0.5261346589615669,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.18,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-03",
+      "TAX_CODE": "TRVL",
+      "CATEGORY_NAME": "Travel Services",
+      "AMOUNT_INR": 53633.84,
+      "Z_SCORE": 1.7454091577878401,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.58,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-04",
+      "TAX_CODE": "TRVL",
+      "CATEGORY_NAME": "Travel Services",
+      "AMOUNT_INR": 46212.88,
+      "Z_SCORE": -1.7321349677554463,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.58,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-05",
+      "TAX_CODE": "TRVL",
+      "CATEGORY_NAME": "Travel Services",
+      "AMOUNT_INR": 51401.96,
+      "Z_SCORE": 0.6995254469313549,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.23,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-06",
+      "TAX_CODE": "TRVL",
+      "CATEGORY_NAME": "Travel Services",
+      "AMOUNT_INR": 51628.48,
+      "Z_SCORE": 0.805675230155908,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.27,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-07",
+      "TAX_CODE": "TRVL",
+      "CATEGORY_NAME": "Travel Services",
+      "AMOUNT_INR": 52722.38,
+      "Z_SCORE": 1.3182888972463898,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.44,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-08",
+      "TAX_CODE": "TRVL",
+      "CATEGORY_NAME": "Travel Services",
+      "AMOUNT_INR": 50466.14,
+      "Z_SCORE": 0.2609898203323815,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.09,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-09",
+      "TAX_CODE": "TRVL",
+      "CATEGORY_NAME": "Travel Services",
+      "AMOUNT_INR": 51012.45,
+      "Z_SCORE": 0.5169967427825153,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.17,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-10",
+      "TAX_CODE": "TRVL",
+      "CATEGORY_NAME": "Travel Services",
+      "AMOUNT_INR": 49851.19,
+      "Z_SCORE": -0.02718256706801334,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.01,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-11",
+      "TAX_CODE": "TRVL",
+      "CATEGORY_NAME": "Travel Services",
+      "AMOUNT_INR": 50025.58,
+      "Z_SCORE": 0.05453852023787319,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.02,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-12",
+      "TAX_CODE": "TRVL",
+      "CATEGORY_NAME": "Travel Services",
+      "AMOUNT_INR": 45119.78,
+      "Z_SCORE": -2.244373745977046,
+      "ANOMALY_FLAG": true,
+      "SEVERITY_SCORE": 0.75,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-01",
+      "TAX_CODE": "UTIL",
+      "CATEGORY_NAME": "Utilities",
+      "AMOUNT_INR": 107451.2,
+      "Z_SCORE": -0.28547072563743003,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.1,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-02",
+      "TAX_CODE": "UTIL",
+      "CATEGORY_NAME": "Utilities",
+      "AMOUNT_INR": 110371.41,
+      "Z_SCORE": 0.18842250511442818,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.06,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-03",
+      "TAX_CODE": "UTIL",
+      "CATEGORY_NAME": "Utilities",
+      "AMOUNT_INR": 114524.0,
+      "Z_SCORE": 0.8623070172172745,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.29,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-04",
+      "TAX_CODE": "UTIL",
+      "CATEGORY_NAME": "Utilities",
+      "AMOUNT_INR": 107466.49,
+      "Z_SCORE": -0.2829894563115255,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.09,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-05",
+      "TAX_CODE": "UTIL",
+      "CATEGORY_NAME": "Utilities",
+      "AMOUNT_INR": 111821.95,
+      "Z_SCORE": 0.423816907207016,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.14,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-06",
+      "TAX_CODE": "UTIL",
+      "CATEGORY_NAME": "Utilities",
+      "AMOUNT_INR": 111987.68,
+      "Z_SCORE": 0.45071165968457866,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.15,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-07",
+      "TAX_CODE": "UTIL",
+      "CATEGORY_NAME": "Utilities",
+      "AMOUNT_INR": 118128.42,
+      "Z_SCORE": 1.447234210394001,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.48,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-08",
+      "TAX_CODE": "UTIL",
+      "CATEGORY_NAME": "Utilities",
+      "AMOUNT_INR": 107843.41,
+      "Z_SCORE": -0.2218226783965847,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.07,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-09",
+      "TAX_CODE": "UTIL",
+      "CATEGORY_NAME": "Utilities",
+      "AMOUNT_INR": 120374.02,
+      "Z_SCORE": 1.8116513718229301,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.6,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-10",
+      "TAX_CODE": "UTIL",
+      "CATEGORY_NAME": "Utilities",
+      "AMOUNT_INR": 116285.53,
+      "Z_SCORE": 1.1481690417861645,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.38,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-11",
+      "TAX_CODE": "UTIL",
+      "CATEGORY_NAME": "Utilities",
+      "AMOUNT_INR": 101471.35,
+      "Z_SCORE": -1.255883961641515,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.42,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-12",
+      "TAX_CODE": "UTIL",
+      "CATEGORY_NAME": "Utilities",
+      "AMOUNT_INR": 101158.84,
+      "Z_SCORE": -1.306598250525625,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.44,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-01",
+      "TAX_CODE": "UTIL",
+      "CATEGORY_NAME": "Utilities",
+      "AMOUNT_INR": 111611.9,
+      "Z_SCORE": 0.38972988157549326,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.13,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-02",
+      "TAX_CODE": "UTIL",
+      "CATEGORY_NAME": "Utilities",
+      "AMOUNT_INR": 114521.33,
+      "Z_SCORE": 0.8618737281982976,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.29,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-03",
+      "TAX_CODE": "UTIL",
+      "CATEGORY_NAME": "Utilities",
+      "AMOUNT_INR": 108544.39,
+      "Z_SCORE": -0.10806727145926345,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.04,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-04",
+      "TAX_CODE": "UTIL",
+      "CATEGORY_NAME": "Utilities",
+      "AMOUNT_INR": 107544.17,
+      "Z_SCORE": -0.2703835046283243,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.09,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-05",
+      "TAX_CODE": "UTIL",
+      "CATEGORY_NAME": "Utilities",
+      "AMOUNT_INR": 115956.78,
+      "Z_SCORE": 1.0948193170712732,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.36,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-06",
+      "TAX_CODE": "UTIL",
+      "CATEGORY_NAME": "Utilities",
+      "AMOUNT_INR": 108266.02,
+      "Z_SCORE": -0.15324130299959524,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.05,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-07",
+      "TAX_CODE": "UTIL",
+      "CATEGORY_NAME": "Utilities",
+      "AMOUNT_INR": 110353.54,
+      "Z_SCORE": 0.1855225520173768,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.06,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-08",
+      "TAX_CODE": "UTIL",
+      "CATEGORY_NAME": "Utilities",
+      "AMOUNT_INR": 106360.17,
+      "Z_SCORE": -0.4625236538676594,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.15,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-09",
+      "TAX_CODE": "UTIL",
+      "CATEGORY_NAME": "Utilities",
+      "AMOUNT_INR": 103065.14,
+      "Z_SCORE": -0.997242873418408,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.33,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-10",
+      "TAX_CODE": "UTIL",
+      "CATEGORY_NAME": "Utilities",
+      "AMOUNT_INR": 92173.03,
+      "Z_SCORE": -2.7648202728535893,
+      "ANOMALY_FLAG": true,
+      "SEVERITY_SCORE": 0.92,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-11",
+      "TAX_CODE": "UTIL",
+      "CATEGORY_NAME": "Utilities",
+      "AMOUNT_INR": 104601.7,
+      "Z_SCORE": -0.7478891000103063,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.25,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-12",
+      "TAX_CODE": "UTIL",
+      "CATEGORY_NAME": "Utilities",
+      "AMOUNT_INR": 109165.18,
+      "Z_SCORE": -0.007325140339089777,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.0,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-01",
+      "TAX_CODE": "CMFG",
+      "CATEGORY_NAME": "Contract Manufacturing",
+      "AMOUNT_INR": 244178.38,
+      "Z_SCORE": -0.6910063234308841,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.23,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-02",
+      "TAX_CODE": "CMFG",
+      "CATEGORY_NAME": "Contract Manufacturing",
+      "AMOUNT_INR": 232190.65,
+      "Z_SCORE": -1.5684877107852628,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.52,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-03",
+      "TAX_CODE": "CMFG",
+      "CATEGORY_NAME": "Contract Manufacturing",
+      "AMOUNT_INR": 234739.45,
+      "Z_SCORE": -1.3819198985231538,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.46,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-04",
+      "TAX_CODE": "CMFG",
+      "CATEGORY_NAME": "Contract Manufacturing",
+      "AMOUNT_INR": 263214.03,
+      "Z_SCORE": 0.7023707855957947,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.23,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-05",
+      "TAX_CODE": "CMFG",
+      "CATEGORY_NAME": "Contract Manufacturing",
+      "AMOUNT_INR": 262194.31,
+      "Z_SCORE": 0.6277290210321089,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.21,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-06",
+      "TAX_CODE": "CMFG",
+      "CATEGORY_NAME": "Contract Manufacturing",
+      "AMOUNT_INR": 269225.46,
+      "Z_SCORE": 1.1423972073106416,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.38,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-07",
+      "TAX_CODE": "CMFG",
+      "CATEGORY_NAME": "Contract Manufacturing",
+      "AMOUNT_INR": 243521.62,
+      "Z_SCORE": -0.7390800351310032,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.25,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-08",
+      "TAX_CODE": "CMFG",
+      "CATEGORY_NAME": "Contract Manufacturing",
+      "AMOUNT_INR": 231706.06,
+      "Z_SCORE": -1.6039588721726195,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.53,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-09",
+      "TAX_CODE": "CMFG",
+      "CATEGORY_NAME": "Contract Manufacturing",
+      "AMOUNT_INR": 252182.22,
+      "Z_SCORE": -0.10513888836499065,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.04,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-10",
+      "TAX_CODE": "CMFG",
+      "CATEGORY_NAME": "Contract Manufacturing",
+      "AMOUNT_INR": 259399.16,
+      "Z_SCORE": 0.4231288089933339,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.14,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-11",
+      "TAX_CODE": "CMFG",
+      "CATEGORY_NAME": "Contract Manufacturing",
+      "AMOUNT_INR": 250857.04,
+      "Z_SCORE": -0.20213980387562266,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.07,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2024-12",
+      "TAX_CODE": "CMFG",
+      "CATEGORY_NAME": "Contract Manufacturing",
+      "AMOUNT_INR": 252307.92,
+      "Z_SCORE": -0.09593786278379592,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.03,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-01",
+      "TAX_CODE": "CMFG",
+      "CATEGORY_NAME": "Contract Manufacturing",
+      "AMOUNT_INR": 241070.61,
+      "Z_SCORE": -0.9184897862030963,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.31,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-02",
+      "TAX_CODE": "CMFG",
+      "CATEGORY_NAME": "Contract Manufacturing",
+      "AMOUNT_INR": 273709.91,
+      "Z_SCORE": 1.4706512977448858,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.49,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-03",
+      "TAX_CODE": "CMFG",
+      "CATEGORY_NAME": "Contract Manufacturing",
+      "AMOUNT_INR": 284002.11,
+      "Z_SCORE": 2.2240227813309144,
+      "ANOMALY_FLAG": true,
+      "SEVERITY_SCORE": 0.74,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-04",
+      "TAX_CODE": "CMFG",
+      "CATEGORY_NAME": "Contract Manufacturing",
+      "AMOUNT_INR": 260704.98,
+      "Z_SCORE": 0.5187126055282157,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.17,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-05",
+      "TAX_CODE": "CMFG",
+      "CATEGORY_NAME": "Contract Manufacturing",
+      "AMOUNT_INR": 263172.53,
+      "Z_SCORE": 0.6993330563864109,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.23,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-06",
+      "TAX_CODE": "CMFG",
+      "CATEGORY_NAME": "Contract Manufacturing",
+      "AMOUNT_INR": 259487.12,
+      "Z_SCORE": 0.4295673309513429,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.14,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-07",
+      "TAX_CODE": "CMFG",
+      "CATEGORY_NAME": "Contract Manufacturing",
+      "AMOUNT_INR": 236528.19,
+      "Z_SCORE": -1.2509871817522336,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.42,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-08",
+      "TAX_CODE": "CMFG",
+      "CATEGORY_NAME": "Contract Manufacturing",
+      "AMOUNT_INR": 260655.42,
+      "Z_SCORE": 0.5150848980675639,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.17,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-09",
+      "TAX_CODE": "CMFG",
+      "CATEGORY_NAME": "Contract Manufacturing",
+      "AMOUNT_INR": 261473.27,
+      "Z_SCORE": 0.574950122980684,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.19,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-10",
+      "TAX_CODE": "CMFG",
+      "CATEGORY_NAME": "Contract Manufacturing",
+      "AMOUNT_INR": 237195.15,
+      "Z_SCORE": -1.2021668474512552,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.4,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-11",
+      "TAX_CODE": "CMFG",
+      "CATEGORY_NAME": "Contract Manufacturing",
+      "AMOUNT_INR": 255776.29,
+      "Z_SCORE": 0.15794090487766296,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.05,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    },
+    {
+      "MONTH": "2025-12",
+      "TAX_CODE": "CMFG",
+      "CATEGORY_NAME": "Contract Manufacturing",
+      "AMOUNT_INR": 257353.97,
+      "Z_SCORE": 0.27342438967430494,
+      "ANOMALY_FLAG": false,
+      "SEVERITY_SCORE": 0.09,
+      "BUSINESS_RULE": "z_score_threshold>2 based on category monthly baseline"
+    }
+  ],
+  "metadata": {
+    "validation_status": "pass",
+    "check": "z_score over 24 months"
+  }
+}

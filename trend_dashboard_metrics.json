@@ -1,0 +1,71 @@
+{
+  "metrics": [
+    {
+      "TAX_CODE": "PKG",
+      "CATEGORY_NAME": "Packaging Materials",
+      "YoY_Growth_%": 0.64
+    },
+    {
+      "TAX_CODE": "CHEM",
+      "CATEGORY_NAME": "Industrial Chemicals",
+      "YoY_Growth_%": 0.86
+    },
+    {
+      "TAX_CODE": "LOG",
+      "CATEGORY_NAME": "Logistics & Transportation",
+      "YoY_Growth_%": 1.4
+    },
+    {
+      "TAX_CODE": "MKT",
+      "CATEGORY_NAME": "Marketing Services",
+      "YoY_Growth_%": -0.9
+    },
+    {
+      "TAX_CODE": "ITSV",
+      "CATEGORY_NAME": "IT Services",
+      "YoY_Growth_%": 1.66
+    },
+    {
+      "TAX_CODE": "FAC",
+      "CATEGORY_NAME": "Facility Management",
+      "YoY_Growth_%": -1.09
+    },
+    {
+      "TAX_CODE": "MRO",
+      "CATEGORY_NAME": "MRO & Parts",
+      "YoY_Growth_%": 3.42
+    },
+    {
+      "TAX_CODE": "OFF",
+      "CATEGORY_NAME": "Office Supplies",
+      "YoY_Growth_%": -1.16
+    },
+    {
+      "TAX_CODE": "PROF",
+      "CATEGORY_NAME": "Professional Services",
+      "YoY_Growth_%": 1.75
+    },
+    {
+      "TAX_CODE": "TRVL",
+      "CATEGORY_NAME": "Travel Services",
+      "YoY_Growth_%": 1.61
+    },
+    {
+      "TAX_CODE": "UTIL",
+      "CATEGORY_NAME": "Utilities",
+      "YoY_Growth_%": -2.76
+    },
+    {
+      "TAX_CODE": "CMFG",
+      "CATEGORY_NAME": "Contract Manufacturing",
+      "YoY_Growth_%": 3.18
+    }
+  ],
+  "metadata": {
+    "validation_status": "pass",
+    "checks": [
+      "time_series_completeness",
+      "baseline_consistency"
+    ]
+  }
+}
